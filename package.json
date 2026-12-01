@@ -1,0 +1,16 @@
+{
+  "name": "football-content-studio",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "smoke": "bash scripts/smoke.sh"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@types/react": "19.2.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.548",
+    "typescript": "5.9.3"
+  }
+}
